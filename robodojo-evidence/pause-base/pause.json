@@ -1,0 +1,62 @@
+{
+  "frames": [
+    {
+      "seq": 1,
+      "t_sim": 0.0,
+      "phase": "idle"
+    },
+    {
+      "seq": 2,
+      "t_sim": 0.5,
+      "phase": "idle"
+    },
+    {
+      "seq": 3,
+      "t_sim": 1.0,
+      "phase": "idle"
+    },
+    {
+      "seq": 4,
+      "t_sim": 0.04,
+      "phase": "reached"
+    },
+    {
+      "seq": 5,
+      "t_sim": 0.54,
+      "phase": "idle"
+    },
+    {
+      "seq": 6,
+      "t_sim": 1.04,
+      "phase": "idle"
+    },
+    {
+      "seq": 7,
+      "t_sim": 1.54,
+      "phase": "idle"
+    }
+  ],
+  "injected": {
+    "kind": "pause",
+    "due_s": 1.02,
+    "seq": 6,
+    "t_sim": 1.04,
+    "phase": "idle"
+  },
+  "actions": [
+    {
+      "executed": 1,
+      "outcome": "reached",
+      "done": false,
+      "env_end_reason": null,
+      "left_width_cm": 0.0
+    }
+  ],
+  "episode": {
+    "task_name": "align_blocks",
+    "layout_set": 0,
+    "layout_id": 0,
+    "config_name": "arx_x5",
+    "random_seed": 0
+  }
+}
